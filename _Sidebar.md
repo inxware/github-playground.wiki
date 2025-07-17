@@ -1,1 +1,1 @@
-- [adc_config](adc_config.md)
+- [adc_config](Components/adc_config)
